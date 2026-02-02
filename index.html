@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northview College</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+<header class="header">
+  <div class="header-left">
+    <img src="images/North.png" alt="Logo" class="logo">
+    <h1>Northview College</h1>
+  </div>
+
+  <nav class="nav">
+    <a>Home</a>
+    <a>Events</a>
+    <a>Admissions</a>
+    <a>Contact</a>
+  </nav>
+</header>
+
+<div class="search-bar">
+  <input type="text" id="searchInput" placeholder="Search events by title or date">
+  
+  <select id="categoryFilter">
+    <option value="all">All Categories</option>
+    <option value="Technical">Technical</option>
+    <option value="Non-Technical">Non-Technical</option>
+  </select>
+</div>
+
+<div class="events-list" id="eventsList"></div>
+
+<div class="pagination">
+  <button id="prevBtn">Previous</button>
+  <span id="pageInfo"></span>
+  <button id="nextBtn">Next</button>
+</div>
+
+<footer class="footer">
+  <div class="footer-content">
+
+    <div class="footer-left">
+      <h3>Northview College</h3>
+      <pre><i class="fa-solid fa-phone"></i> +91 98765 43210   |  <i class="fa-solid fa-envelope"></i> info@northviewcollege.edu</pre>
+    </div>
+<br>
+    <div class="footer-right">
+      <a href="https://www.linkedin.com" target="_blank" aria-label="LinkedIn">
+        <i class="fa-brands fa-linkedin"></i>
+      </a>
+      <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+      <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+        <i class="fa-brands fa-twitter"></i>
+      </a>
+    </div>
+
+  </div>
+
+
+  <p class="footer-bottom">© 2026 Northview College. All rights reserved.</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html> 
+
+
